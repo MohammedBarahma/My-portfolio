@@ -22,7 +22,7 @@ export const fixoraServices: FixoraService[] = [
   {
     id: 'plumbing',
     group: 'systems',
-    image: '/images/fixora-plumbing.jpg',
+    image: '/images/fixora-plumbing.webp',
     en: {
       title: 'Plumbing & Fixture Care',
       categoryLabel: 'Water & Piping',
@@ -39,7 +39,7 @@ export const fixoraServices: FixoraService[] = [
   {
     id: 'electrical',
     group: 'systems',
-    image: '/images/fixora-electrical.jpg',
+    image: '/images/fixora-electrical.webp',
     en: {
       title: 'Electrical Maintenance',
       categoryLabel: 'Power & Lighting',
@@ -56,7 +56,7 @@ export const fixoraServices: FixoraService[] = [
   {
     id: 'air-conditioning',
     group: 'climate',
-    image: '/images/fixora-interior.jpg',
+    image: '/images/fixora-interior.webp',
     en: {
       title: 'Air Conditioning Service',
       categoryLabel: 'Cooling & Airflow',
@@ -73,7 +73,7 @@ export const fixoraServices: FixoraService[] = [
   {
     id: 'home-repairs',
     group: 'finishing',
-    image: '/images/fixora-hero.jpg',
+    image: '/images/fixora-hero.webp',
     en: {
       title: 'Home Repairs & Fixtures',
       categoryLabel: 'Carpentry & Hardware',
@@ -90,7 +90,7 @@ export const fixoraServices: FixoraService[] = [
   {
     id: 'painting',
     group: 'finishing',
-    image: '/images/fixora-painting.jpg',
+    image: '/images/fixora-painting.webp',
     en: {
       title: 'Interior Painting & Refresh',
       categoryLabel: 'Walls & Finishes',
@@ -107,7 +107,7 @@ export const fixoraServices: FixoraService[] = [
   {
     id: 'general-maintenance',
     group: 'climate',
-    image: '/images/fixora-hero.jpg',
+    image: '/images/fixora-hero.webp',
     en: {
       title: 'Preventive Home Checkups',
       categoryLabel: 'Home Improvement',
@@ -215,22 +215,22 @@ export const fixoraCopy = {
       subtitle: 'Examples of residential maintenance environments and attention to clean finishes.',
       cards: [
         {
-          image: '/images/fixora-plumbing.jpg',
+          image: '/images/fixora-plumbing.webp',
           title: 'Bathroom & Kitchen Fixtures',
           caption: 'Leak-free mixer installations, sink sealing, and stone countertop care.',
         },
         {
-          image: '/images/fixora-electrical.jpg',
+          image: '/images/fixora-electrical.webp',
           title: 'Safe Electrical Troubleshooting',
           caption: 'Organized panel checks, lighting upgrades, and clean switch replacements.',
         },
         {
-          image: '/images/fixora-painting.jpg',
+          image: '/images/fixora-painting.webp',
           title: 'Color Selection & Wall Refreshes',
           caption: 'Thoughtful shade testing, neat preparation, and smooth interior finishes.',
         },
         {
-          image: '/images/fixora-interior.jpg',
+          image: '/images/fixora-interior.webp',
           title: 'Living Room Comfort & Airflow',
           caption: 'Quiet climate upkeep, fixture mounting, and routine home preservation.',
         },
@@ -383,22 +383,22 @@ export const fixoraCopy = {
       subtitle: 'نماذج توضح مستوى الترتيب والتشطيب في بيئات الصيانة المنزلية.',
       cards: [
         {
-          image: '/images/fixora-plumbing.jpg',
+          image: '/images/fixora-plumbing.webp',
           title: 'صيانة المطابخ والحمامات',
           caption: 'تركيب نظيف للخلاطات، معالجة التسربات، وعناية بالأسطح الرخامية.',
         },
         {
-          image: '/images/fixora-electrical.jpg',
+          image: '/images/fixora-electrical.webp',
           title: 'فحص الكهرباء والإنارة',
           caption: 'فحص منظم للوحات التوزيع وتبديل المفاتيح ووحدات الإضاءة بأمان.',
         },
         {
-          image: '/images/fixora-painting.jpg',
+          image: '/images/fixora-painting.webp',
           title: 'اختيار الألوان وتجديد الجدران',
           caption: 'تنسيق درجات الدهان وتجهيز الجدران لتشطيب داخلي متجانس.',
         },
         {
-          image: '/images/fixora-interior.jpg',
+          image: '/images/fixora-interior.webp',
           title: 'راحة الغرف وتدفق الهواء',
           caption: 'صيانة دورية للتكييف وتثبيت المستلزمات المنزلية بعناية.',
         },

@@ -60,7 +60,7 @@ export const siteConfig: SiteConfig = {
     en: '',
     ar: '',
   },
-  profilePhoto: '/images/profile.jpg',
+  profilePhoto: '/images/profile.webp',
   socialLinks: [],
 };
 

@@ -14,6 +14,7 @@ import { SmartImage } from '../../components/SmartImage';
 import { useLanguage } from '../../context/LanguageContext';
 import { useRouter } from '../../context/RouterContext';
 import { useDocumentMeta } from '../../hooks/useDocumentMeta';
+import { havenCopy } from './havenCopy';
 import {
   havenProperties,
   HavenProperty,
@@ -21,9 +22,9 @@ import {
 } from './havenData';
 
 export function HavenDemo() {
-  const { language, t } = useLanguage();
+  const { language } = useLanguage();
   const { navigate } = useRouter();
-  const haven = t.demos.haven;
+  const haven = havenCopy[language];
 
   useDocumentMeta(`${haven.brand} — ${haven.tagline}`, haven.conceptNote);
 
@@ -158,9 +159,10 @@ export function HavenDemo() {
           <div className="overflow-hidden rounded-2xl border border-[#E3DDD2] bg-white shadow-sm lg:col-span-7">
             <div className="aspect-[16/10] w-full">
               <SmartImage
-                src="/images/haven-hero.jpg"
+                src="/images/haven-hero.webp"
                 alt={haven.hero.title}
                 loading="eager"
+                fetchPriority="high"
                 className="h-full w-full object-cover"
               />
             </div>

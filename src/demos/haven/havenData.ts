@@ -34,7 +34,7 @@ export const havenProperties: HavenProperty[] = [
     areaSqm: 480,
     bedrooms: 4,
     bathrooms: 5,
-    gallery: ['/images/haven-hero.jpg', '/images/haven-loft.jpg', '/images/haven-townhouse.jpg'],
+    gallery: ['/images/haven-hero.webp', '/images/haven-loft.webp', '/images/haven-townhouse.webp'],
     en: {
       title: 'The Olive Courtyard Villa',
       location: 'West Ridge Quarter',
@@ -79,7 +79,7 @@ export const havenProperties: HavenProperty[] = [
     areaSqm: 310,
     bedrooms: 3,
     bathrooms: 4,
-    gallery: ['/images/haven-loft.jpg', '/images/haven-hero.jpg', '/images/haven-coastal.jpg'],
+    gallery: ['/images/haven-loft.webp', '/images/haven-hero.webp', '/images/haven-coastal.webp'],
     en: {
       title: 'Gallery Floor Penthouse',
       location: 'Botanical Boulevard',
@@ -124,7 +124,7 @@ export const havenProperties: HavenProperty[] = [
     areaSqm: 540,
     bedrooms: 5,
     bathrooms: 6,
-    gallery: ['/images/haven-coastal.jpg', '/images/haven-hero.jpg', '/images/haven-loft.jpg'],
+    gallery: ['/images/haven-coastal.webp', '/images/haven-hero.webp', '/images/haven-loft.webp'],
     en: {
       title: 'Horizon Coastal Pavilion',
       location: 'North Cove Headland',
@@ -169,7 +169,7 @@ export const havenProperties: HavenProperty[] = [
     areaSqm: 245,
     bedrooms: 3,
     bathrooms: 3,
-    gallery: ['/images/haven-townhouse.jpg', '/images/haven-loft.jpg', '/images/haven-hero.jpg'],
+    gallery: ['/images/haven-townhouse.webp', '/images/haven-loft.webp', '/images/haven-hero.webp'],
     en: {
       title: 'Archway Garden Townhouse',
       location: 'Old Cedar Lane',

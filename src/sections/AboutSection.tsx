@@ -23,8 +23,11 @@ export function AboutSection() {
                     <div className="aspect-[4/5] w-full overflow-hidden rounded-lg border border-[#E8E5DE]/80 bg-white">
                       <SmartImage
                         src={siteConfig.profilePhoto}
+                        fallbackSrc="/images/profile.jpg"
+                        width={900}
+                        height={1350}
                         alt={siteConfig.ownerName[language]}
-                        loading="eager"
+                        loading="lazy"
                         className="h-full w-full object-cover object-top"
                       />
                     </div>

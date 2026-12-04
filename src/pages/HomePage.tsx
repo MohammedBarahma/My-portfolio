@@ -21,10 +21,10 @@ export function HomePage() {
       <main>
         <HeroSection />
         <ConceptsSection />
-        <ServicesSection />
+        <AboutSection />
         <ValueSection />
         <ProcessSection />
-        <AboutSection />
+        <ServicesSection />
         <FaqSection />
         <ContactSection />
       </main>

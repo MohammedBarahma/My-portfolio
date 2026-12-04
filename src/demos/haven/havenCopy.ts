@@ -1,0 +1,158 @@
+export const havenCopy = {
+  en: {
+    brand: 'HAVEN',
+    tagline: 'Architectural Residences & Curated Living',
+    conceptNote: '',
+    nav: {
+      residences: 'Residences',
+      advisory: 'Advisory',
+      inquire: 'Private Inquiry',
+    },
+    hero: {
+      eyebrow: 'Architectural Living',
+      title: 'Light-filled spaces shaped by stone, timber, and proportion.',
+      subtitle:
+        'An editorial real estate experience highlighting calm architectural photography, structured property specifications, and effortless private viewing inquiries.',
+      cta: 'Explore Residences',
+    },
+    listings: {
+      eyebrow: 'Curated Collection',
+      title: 'Available Residences',
+      sampleNote: 'Search by property name or neighborhood and filter by residence type or bedrooms.',
+      searchPlaceholder: 'Search by residence or neighborhood...',
+      typeAll: 'All Types',
+      types: {
+        villa: 'Courtyard Villa',
+        penthouse: 'Penthouse',
+        townhouse: 'Townhouse',
+        coastal: 'Coastal Pavilion',
+      },
+      bedroomsAny: 'Any Bedrooms',
+      bedroomsPlus: '+ Beds',
+      areaUnit: 'm²',
+      bedsLabel: 'Beds',
+      bathsLabel: 'Baths',
+      viewProperty: 'View Residence',
+      empty: 'No residences match your selected filters.',
+      reset: 'Reset Filters',
+    },
+    modal: {
+      specsTitle: 'Property Specifications',
+      highlightsTitle: 'Architectural Highlights',
+      inquireTitle: 'Request a Private Viewing (Demo)',
+      nameLabel: 'Full Name',
+      namePlaceholder: 'Your name',
+      emailLabel: 'Email Address',
+      emailPlaceholder: 'you@example.com',
+      messageLabel: 'Preferred Viewing Notes',
+      messagePlaceholder: 'Share preferred days or questions about this concept residence.',
+      submit: 'Submit Sample Inquiry',
+      successTitle: 'Sample Viewing Request Recorded',
+      successBody:
+        'This demonstrates an interactive real estate lead capture flow. No external message was dispatched.',
+      close: 'Close residence modal',
+      errors: {
+        nameRequired: 'Please enter your name.',
+        emailInvalid: 'Please enter a valid email address.',
+      },
+    },
+    advisory: {
+      eyebrow: 'Private Advisory',
+      title: 'Designed for High-Trust Property Presentation',
+      body: 'Real estate buyers and investors expect clarity before booking a call. This concept demonstrates how spacious layouts, specification grids, and guided inquiry forms elevate property brands.',
+      pillars: [
+        {
+          title: 'Editorial Photography First',
+          detail: 'Generous aspect ratios keep architectural light and material textures front and center.',
+        },
+        {
+          title: 'Structured Specifications',
+          detail: 'Clear area metrics, bedroom counts, and architectural highlights without clutter.',
+        },
+        {
+          title: 'Guided Viewing Requests',
+          detail: 'Contextual inquiry forms inside every property modal reduce friction for buyers.',
+        },
+      ],
+      contactCta: 'Build a Real Estate Site Like This',
+    },
+  },
+  ar: {
+    brand: 'HAVEN',
+    tagline: 'مساكن معمارية ومعيشة منتقاة',
+    conceptNote: '',
+    nav: {
+      residences: 'العقارات',
+      advisory: 'النهج المعماري',
+      inquire: 'طلب معاينة',
+    },
+    hero: {
+      eyebrow: 'العمارة والسكن المعاصر',
+      title: 'مساحات غنية بالضوء يشكّلها الحجر والخشب وتوازن النِسَب.',
+      subtitle:
+        'تجربة عقارية تحريرية تبرز جماليات التصوير المعماري، وضوح المواصفات الفنية، وسهولة طلب المعاينات الخاصة.',
+      cta: 'استكشف العقارات',
+    },
+    listings: {
+      eyebrow: 'مختارات معمارية',
+      title: 'العقارات والوحدات المتاحة',
+      sampleNote: 'ابحث بالاسم أو الحي وصفّ الوحدات حسب النوع وعدد الغرف.',
+      searchPlaceholder: 'ابحث باسم العقار أو الحي...',
+      typeAll: 'جميع الأنواع',
+      types: {
+        villa: 'فيلا بفناء داخلي',
+        penthouse: 'بنتهاوس',
+        townhouse: 'تاون هاوس',
+        coastal: 'جناح ساحلي',
+      },
+      bedroomsAny: 'أي عدد غرف',
+      bedroomsPlus: '+ غرف',
+      areaUnit: 'م²',
+      bedsLabel: 'غرف',
+      bathsLabel: 'حمامات',
+      viewProperty: 'معاينة العقار',
+      empty: 'لا توجد عقارات تطابق التصفية المختارة.',
+      reset: 'إعادة ضبط الفلاتر',
+    },
+    modal: {
+      specsTitle: 'مواصفات العقار',
+      highlightsTitle: 'أبرز المزايا المعمارية',
+      inquireTitle: 'طلب معاينة خاصة (تجريبي)',
+      nameLabel: 'الاسم الكامل',
+      namePlaceholder: 'اسمك الكريم',
+      emailLabel: 'البريد الإلكتروني',
+      emailPlaceholder: 'you@example.com',
+      messageLabel: 'ملاحظات المعاينة المفضلة',
+      messagePlaceholder: 'اذكر الأوقات المناسبة أو أسئلتك حول هذا النموذج.',
+      submit: 'إرسال طلب معاينة تجريبي',
+      successTitle: 'تم تسجيل طلب المعاينة التجريبي',
+      successBody:
+        'هذا يوضح آلية استلام طلبات المعاينة في المواقع العقارية. لم يتم إرسال بيانات خارجية.',
+      close: 'إغلاق نافذة العقار',
+      errors: {
+        nameRequired: 'يرجى إدخال اسمك.',
+        emailInvalid: 'يرجى إدخال بريد إلكتروني صحيح.',
+      },
+    },
+    advisory: {
+      eyebrow: 'استشارات وتقديم عقاري',
+      title: 'مصمم لتقديم المشاريع العقارية بمستوى رفيع من الثقة',
+      body: 'يبحث مشترو العقارات والمستثمرون عن الوضوح قبل طلب التواصل. يوضح هذا النموذج كيف ترفع المساحات الرحبة والمواصفات المرتبة ونماذج المعاينة السريعة من حضور المطور العقاري.',
+      pillars: [
+        {
+          title: 'أولوية للصورة المعمارية',
+          detail: 'نِسَب عرض سخية تُظهر الإضاءة الطبيعية وتفاصيل المواد بوضوح.',
+        },
+        {
+          title: 'مواصفات واضحة ومنظمة',
+          detail: 'عرض المساحات والغرف والمزايا المعمارية دون ازدحام بصري.',
+        },
+        {
+          title: 'نماذج معاينة سياقية',
+          detail: 'نموذج استفسار مدمج داخل كل عقار يختصر خطوات التواصل.',
+        },
+      ],
+      contactCta: 'اطلب موقعًا عقاريًا مماثلًا',
+    },
+  },
+} as const;

@@ -15,12 +15,41 @@
     />
     <meta property="og:type" content="website" />
     <meta name="theme-color" content="#F7F6F2" />
+    <script>
+      (function () {
+        try {
+          var path = window.location.pathname.replace(/\/+$/, '') || '/';
+          if (path !== '/') return;
+          var lang = window.localStorage.getItem('studio_portfolio_language') === 'ar' ? 'ar' : 'en';
+          var link = document.createElement('link');
+          link.rel = 'preload';
+          link.as = 'image';
+          link.type = 'image/webp';
+          link.href = '/images/hero-nook-' + lang + '-desktop.webp';
+          link.setAttribute(
+            'imagesrcset',
+            '/images/hero-nook-' + lang + '-desktop-768w.webp 768w, /images/hero-nook-' + lang + '-desktop.webp 1400w'
+          );
+          link.setAttribute('imagesizes', '(max-width: 1023px) 92vw, 56vw');
+          link.setAttribute('fetchpriority', 'high');
+          document.head.appendChild(link);
+        } catch (e) {}
+      })();
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Instrument+Serif&family=Inter:wght@400;500;600;700&display=swap"
       rel="stylesheet"
+      media="print"
+      onload="this.media='all'"
     />
+    <noscript>
+      <link
+        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Instrument+Serif&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+      />
+    </noscript>
   </head>
   <body class="bg-[#F7F6F2] text-[#202735] antialiased selection:bg-[#E8E5DE] selection:text-[#202735]">
     <div id="root"></div>

@@ -17,9 +17,9 @@ export function Footer() {
   const navLinks = [
     { id: 'hero', label: t.nav.home },
     { id: 'concepts', label: t.nav.concepts },
-    { id: 'services', label: t.nav.services },
-    { id: 'process', label: t.nav.process },
     { id: 'about', label: t.nav.about },
+    { id: 'process', label: t.nav.process },
+    { id: 'services', label: t.nav.services },
     { id: 'contact', label: t.nav.contact },
   ];
 

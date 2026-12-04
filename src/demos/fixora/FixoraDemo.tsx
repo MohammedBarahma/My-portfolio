@@ -227,9 +227,10 @@ export function FixoraDemo() {
             <div className="overflow-hidden rounded-2xl border border-[#E4E1D9] bg-white p-2.5 shadow-sm">
               <div className="aspect-[16/11] w-full overflow-hidden rounded-xl">
                 <SmartImage
-                  src="/images/fixora-hero.jpg"
+                  src="/images/fixora-hero.webp"
                   alt={copy.hero.title}
                   loading="eager"
+                  fetchPriority="high"
                   className="h-full w-full object-cover"
                 />
               </div>

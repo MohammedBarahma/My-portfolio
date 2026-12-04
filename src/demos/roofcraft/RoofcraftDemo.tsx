@@ -240,9 +240,10 @@ export function RoofcraftDemo() {
             <div className="overflow-hidden rounded-xl border border-white/15 bg-[#121924]">
               <div className="aspect-[16/11] w-full">
                 <SmartImage
-                  src="/images/roofcraft-hero.jpg"
+                  src="/images/roofcraft-hero.webp"
                   alt={copy.hero.title}
                   loading="eager"
+                  fetchPriority="high"
                   className="h-full w-full object-cover"
                 />
               </div>
@@ -327,7 +328,7 @@ export function RoofcraftDemo() {
               <div className="mt-7 overflow-hidden rounded-xl border border-[#E2DDD4]">
                 <div className="aspect-[16/10] w-full">
                   <SmartImage
-                    src="/images/roofcraft-slate.jpg"
+                    src="/images/roofcraft-slate.webp"
                     alt={copy.whySection.title}
                     className="h-full w-full object-cover"
                   />

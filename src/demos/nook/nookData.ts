@@ -26,7 +26,7 @@ export const nookMenuItems: NookMenuItem[] = [
     vegetarian: true,
     chefPick: true,
     featured: true,
-    image: '/images/nook-hero.jpg',
+    image: '/images/nook-hero.webp',
     en: {
       name: 'Whipped Labneh & Fig Tartine',
       description: 'Stone-milled sourdough toast, strained labneh, roasted figs, thyme blossom honey, and olive oil.',
@@ -58,7 +58,7 @@ export const nookMenuItems: NookMenuItem[] = [
     vegetarian: true,
     chefPick: true,
     featured: true,
-    image: '/images/nook-flatbread.jpg',
+    image: '/images/nook-flatbread.webp',
     en: {
       name: 'Wood-Fired Heirloom Flatbread',
       description: 'Slow-fermented dough blistered in the hearth, topped with confit tomatoes, goat cheese, and basil.',

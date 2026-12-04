@@ -16,8 +16,13 @@ export function HeroSection() {
 
   const desktopScreenshot =
     language === 'ar'
-      ? '/images/hero-nook-ar-desktop.png'
-      : '/images/hero-nook-en-desktop.png';
+      ? '/images/hero-nook-ar-desktop.webp'
+      : '/images/hero-nook-en-desktop.webp';
+
+  const desktopSrcSet =
+    language === 'ar'
+      ? '/images/hero-nook-ar-desktop-768w.webp 768w, /images/hero-nook-ar-desktop.webp 1400w'
+      : '/images/hero-nook-en-desktop-768w.webp 768w, /images/hero-nook-en-desktop.webp 1400w';
 
   return (
     <section
@@ -115,8 +120,13 @@ export function HeroSection() {
                 <div className="aspect-[16/10.25] w-full overflow-hidden bg-[#FAF6EE]">
                   <SmartImage
                     src={desktopScreenshot}
+                    srcSet={desktopSrcSet}
+                    sizes="(max-width: 1023px) 92vw, 56vw"
+                    width={1400}
+                    height={897}
                     alt={t.hero.mockupTitle}
                     loading="eager"
+                    fetchPriority="high"
                     className="h-full w-full object-cover object-top"
                   />
                 </div>

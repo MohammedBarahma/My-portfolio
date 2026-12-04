@@ -14,6 +14,7 @@ import { SmartImage } from '../../components/SmartImage';
 import { buildWhatsAppUrl, isWhatsAppConfigured } from '../../config/siteConfig';
 import { useLanguage } from '../../context/LanguageContext';
 import { useDocumentMeta } from '../../hooks/useDocumentMeta';
+import { voltCopy } from './voltCopy';
 import { VoltCategory, VoltProduct, voltProducts } from './voltData';
 
 interface CartItem {
@@ -22,8 +23,8 @@ interface CartItem {
 }
 
 export function VoltDemo() {
-  const { language, t } = useLanguage();
-  const volt = t.demos.volt;
+  const { language } = useLanguage();
+  const volt = voltCopy[language];
 
   useDocumentMeta(`${volt.brand} — ${volt.tagline}`, volt.conceptNote);
 
@@ -193,9 +194,10 @@ export function VoltDemo() {
           <div className="overflow-hidden rounded-2xl border border-[#E3E7EC] bg-[#F5F6F8] lg:col-span-7">
             <div className="aspect-[16/10] w-full">
               <SmartImage
-                src="/images/volt-hero.jpg"
+                src="/images/volt-hero.webp"
                 alt={volt.hero.title}
                 loading="eager"
+                fetchPriority="high"
                 className="h-full w-full object-cover"
               />
             </div>

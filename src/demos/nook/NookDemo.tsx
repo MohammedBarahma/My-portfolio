@@ -16,11 +16,12 @@ import { SmartImage } from '../../components/SmartImage';
 import { buildWhatsAppUrl, isWhatsAppConfigured } from '../../config/siteConfig';
 import { useLanguage } from '../../context/LanguageContext';
 import { useDocumentMeta } from '../../hooks/useDocumentMeta';
+import { nookCopy } from './nookCopy';
 import { NookCategory, nookMenuItems } from './nookData';
 
 export function NookDemo() {
   const { language, t } = useLanguage();
-  const nook = t.demos.nook;
+  const nook = nookCopy[language];
 
   useDocumentMeta(`${nook.brand} — ${nook.tagline}`, nook.conceptNote);
 
@@ -236,9 +237,10 @@ export function NookDemo() {
             <div className="overflow-hidden rounded-2xl border border-[#E5DCCB] bg-[#EFE6D6] shadow-sm">
               <div className="aspect-[16/10] w-full">
                 <SmartImage
-                  src="/images/nook-hero.jpg"
+                  src="/images/nook-hero.webp"
                   alt={nook.hero.title}
                   loading="eager"
+                  fetchPriority="high"
                   className="h-full w-full object-cover"
                 />
               </div>
@@ -256,7 +258,7 @@ export function NookDemo() {
           <div className="overflow-hidden rounded-2xl border border-[#DFD4C0] bg-white lg:col-span-5">
             <div className="aspect-[4/3] w-full">
               <SmartImage
-                src="/images/nook-interior.jpg"
+                src="/images/nook-interior.webp"
                 alt={nook.story.title}
                 className="h-full w-full object-cover"
               />
@@ -304,7 +306,7 @@ export function NookDemo() {
             >
               <div className="aspect-[4/3] sm:col-span-5 sm:aspect-auto">
                 <SmartImage
-                  src={dish.image || '/images/nook-flatbread.jpg'}
+                  src={dish.image || '/images/nook-flatbread.webp'}
                   alt={dish[language].name}
                   className="h-full w-full object-cover"
                 />

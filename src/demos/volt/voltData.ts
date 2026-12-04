@@ -27,8 +27,8 @@ export const voltProducts: VoltProduct[] = [
     category: 'kitchen',
     price: 680,
     featured: true,
-    image: '/images/volt-hero.jpg',
-    gallery: ['/images/volt-hero.jpg', '/images/volt-kettle.jpg'],
+    image: '/images/volt-hero.webp',
+    gallery: ['/images/volt-hero.webp', '/images/volt-kettle.webp'],
     en: {
       name: 'Forma Dual-Boiler Espresso System',
       shortDesc:
@@ -58,8 +58,8 @@ export const voltProducts: VoltProduct[] = [
     category: 'kitchen',
     price: 165,
     featured: true,
-    image: '/images/volt-kettle.jpg',
-    gallery: ['/images/volt-kettle.jpg', '/images/volt-hero.jpg'],
+    image: '/images/volt-kettle.webp',
+    gallery: ['/images/volt-kettle.webp', '/images/volt-hero.webp'],
     en: {
       name: 'Arc Gooseneck Precision Kettle',
       shortDesc:
@@ -89,8 +89,8 @@ export const voltProducts: VoltProduct[] = [
     category: 'climate',
     price: 390,
     featured: true,
-    image: '/images/volt-purifier.jpg',
-    gallery: ['/images/volt-purifier.jpg', '/images/volt-hero.jpg'],
+    image: '/images/volt-purifier.webp',
+    gallery: ['/images/volt-purifier.webp', '/images/volt-hero.webp'],
     en: {
       name: 'Breeze H13 Architectural Air Purifier',
       shortDesc:
@@ -120,8 +120,8 @@ export const voltProducts: VoltProduct[] = [
     category: 'audio',
     price: 440,
     featured: false,
-    image: '/images/volt-speaker.jpg',
-    gallery: ['/images/volt-speaker.jpg', '/images/volt-purifier.jpg'],
+    image: '/images/volt-speaker.webp',
+    gallery: ['/images/volt-speaker.webp', '/images/volt-purifier.webp'],
     en: {
       name: 'Tone S1 Woven Acoustic Speaker',
       shortDesc:
@@ -151,8 +151,8 @@ export const voltProducts: VoltProduct[] = [
     category: 'care',
     price: 520,
     featured: false,
-    image: '/images/volt-vacuum.jpg',
-    gallery: ['/images/volt-vacuum.jpg', '/images/volt-purifier.jpg'],
+    image: '/images/volt-vacuum.webp',
+    gallery: ['/images/volt-vacuum.webp', '/images/volt-purifier.webp'],
     en: {
       name: 'Sweep R2 LiDAR Floor Care Unit',
       shortDesc:
@@ -182,8 +182,8 @@ export const voltProducts: VoltProduct[] = [
     category: 'climate',
     price: 220,
     featured: false,
-    image: '/images/volt-purifier.jpg',
-    gallery: ['/images/volt-purifier.jpg', '/images/volt-speaker.jpg'],
+    image: '/images/volt-purifier.webp',
+    gallery: ['/images/volt-purifier.webp', '/images/volt-speaker.webp'],
     en: {
       name: 'Breeze Compact Desk Air Unit',
       shortDesc:

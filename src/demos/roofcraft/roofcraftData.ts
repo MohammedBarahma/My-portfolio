@@ -117,7 +117,7 @@ export const roofcraftProjects: RoofcraftProjectItem[] = [
   {
     id: 'terracotta-villa',
     category: 'residential',
-    image: '/images/roofcraft-hero.jpg',
+    image: '/images/roofcraft-hero.webp',
     en: {
       title: 'Terracotta Ridge & Gutter Assembly',
       system: 'Interlocking Clay Tile · Continuous Gutter Line',
@@ -144,7 +144,7 @@ export const roofcraftProjects: RoofcraftProjectItem[] = [
   {
     id: 'heritage-slate',
     category: 'restoration',
-    image: '/images/roofcraft-slate.jpg',
+    image: '/images/roofcraft-slate.webp',
     en: {
       title: 'Natural Slate & Stonework Flashing',
       system: 'Natural Slate · Dormer & Eaves Restoration',
@@ -171,7 +171,7 @@ export const roofcraftProjects: RoofcraftProjectItem[] = [
   {
     id: 'steep-pitch-crew',
     category: 'restoration',
-    image: '/images/roofcraft-repair.jpg',
+    image: '/images/roofcraft-repair.webp',
     en: {
       title: 'Multi-Slope Shingle & Chimney Re-Flashing',
       system: 'Architectural Shingles · Chimney Step Flashing',
@@ -198,7 +198,7 @@ export const roofcraftProjects: RoofcraftProjectItem[] = [
   {
     id: 'commercial-underlayment',
     category: 'commercial',
-    image: '/images/roofcraft-commercial.jpg',
+    image: '/images/roofcraft-commercial.webp',
     en: {
       title: 'Multi-Unit Synthetic Underlayment & Decking',
       system: 'Synthetic Barrier · Commercial Crew Staging',
@@ -225,7 +225,7 @@ export const roofcraftProjects: RoofcraftProjectItem[] = [
   {
     id: 'shingle-staging',
     category: 'residential',
-    image: '/images/roofcraft-shingles.jpg',
+    image: '/images/roofcraft-shingles.webp',
     en: {
       title: 'Architectural Shingle Replacement & Gutter Prep',
       system: 'Laminated Architectural Shingles · Eaves Trim',

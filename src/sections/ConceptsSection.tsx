@@ -14,7 +14,7 @@ export function ConceptsSection() {
       id: 'nook',
       number: '01',
       route: '/demos/nook',
-      image: '/images/nook-hero.jpg',
+      image: '/images/nook-hero.webp',
       accentBg: 'bg-[#F3EFE6]',
       spanClass: 'lg:col-span-2',
       data: t.concepts.items.nook,
@@ -23,7 +23,7 @@ export function ConceptsSection() {
       id: 'volt',
       number: '02',
       route: '/demos/volt-home',
-      image: '/images/volt-hero.jpg',
+      image: '/images/volt-hero.webp',
       accentBg: 'bg-[#EFF1F3]',
       spanClass: 'lg:col-span-2',
       data: t.concepts.items.volt,
@@ -32,7 +32,7 @@ export function ConceptsSection() {
       id: 'haven',
       number: '03',
       route: '/demos/haven',
-      image: '/images/haven-hero.jpg',
+      image: '/images/haven-hero.webp',
       accentBg: 'bg-[#F1EEE8]',
       spanClass: 'lg:col-span-2',
       data: t.concepts.items.haven,
@@ -41,7 +41,7 @@ export function ConceptsSection() {
       id: 'roofcraft',
       number: '04',
       route: '/demos/roofcraft',
-      image: '/images/roofcraft-hero.jpg',
+      image: '/images/roofcraft-hero.webp',
       accentBg: 'bg-[#ECEEF0]',
       spanClass: 'lg:col-span-3',
       data: t.concepts.items.roofcraft,
@@ -50,7 +50,7 @@ export function ConceptsSection() {
       id: 'fixora',
       number: '05',
       route: '/demos/fixora',
-      image: '/images/fixora-hero.jpg',
+      image: '/images/fixora-hero.webp',
       accentBg: 'bg-[#ECF2EF]',
       spanClass: 'lg:col-span-3',
       data: t.concepts.items.fixora,
@@ -126,7 +126,9 @@ export function ConceptsSection() {
                     <SmartImage
                       src={project.image}
                       alt={`${project.data.name} — ${project.data.industry}`}
-                      loading="eager"
+                      loading="lazy"
+                      width={1280}
+                      height={800}
                       className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
                     />
                   </div>
